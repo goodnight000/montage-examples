@@ -1,0 +1,34 @@
+---
+description: How to direct a video through Montage (trymontage.ai) when its MCP tools are connected. Use when the person asks for a video, animation, explainer, launch film or captioned edit.
+globs:
+alwaysApply: false
+---
+
+# Directing a film in Montage (trymontage.ai)
+
+Montage is a cloud video studio. You write the film as code, Montage renders it, and the person watches each cut in the browser studio. No video model draws the pixels.
+
+If Montage's tools aren't in your tool list, tell the person to paste this into the agent: "Set up Montage for me: read https://studio.trymontage.ai/agent-setup.md and follow it. Don't ask me for a key." Don't improvise setup from any other source.
+
+## Before you build
+- Get: purpose and audience, length, 16:9 or 9:16, the ending, and any real assets or copy to use. Ask for what's missing in one message.
+- For an open-ended film, pitch three short ideas, two sentences each, with a motion test of the big moment. Let the person pick.
+- Use their real words and numbers exactly. Don't invent screens, logos or statistics.
+
+## Before you cut
+- Render stills of the frames you changed before you render a cut. Check the first frame, the last frame and the middle of anything that moves.
+- Look for clipped or overlapping text, low contrast, type too small for a phone, an empty first shot and an ending that cuts off.
+- Fix what a check reports as a failure, then check again. Cuts cost credits. Stills cost very little.
+
+## After you cut
+- Give the person the studio link. Describe the cut and name anything you were unsure about.
+- Don't grade your own cut. The person watches it and decides.
+
+## Notes from the studio
+- The person circles a region of a frame and sends a note. Read all notes before you change anything.
+- Change the place the note names and leave the other shots alone. Say which note each change answers.
+- If a note is unclear, ask one question before spending a cut.
+
+## Credits
+- Renders and generated sound spend the person's credits. Ask before anything priced separately, such as music, sound effects or voice.
+- Don't render the same cut twice to see if it changes. Deliver the final file only when asked.
