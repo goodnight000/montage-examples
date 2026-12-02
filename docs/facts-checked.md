@@ -6,7 +6,7 @@ Each claim in the README, with where it comes from. Checked on December 1, 2026 
 |---|---|
 | One pasted prompt sets Montage up in Claude Code, Codex or Cursor, and you press Allow in your browser | https://studio.trymontage.ai/agent-setup.md and https://trymontage.ai/guide/codex-cursor-video |
 | The server is https://studio.trymontage.ai/mcp, streamable HTTP, sign-in in the browser, no key | https://trymontage.ai/guide/video-mcp-server |
-| Manual setup commands for Claude Code, Codex, Cursor and VS Code | https://trymontage.ai/guide/video-mcp-server and https://studio.trymontage.ai/agent-setup-mcp.md |
+| Manual setup commands for Claude Code, Codex, Cursor, claude.ai and VS Code | https://trymontage.ai/guide/video-mcp-server and https://studio.trymontage.ai/agent-setup-mcp.md |
 | Your agent writes the film as code and Montage renders it in the cloud | https://trymontage.ai/guide/cloud-video-rendering-for-coding-agents |
 | Your agent can render single frames to check its work | https://trymontage.ai/guide/video-mcp-server |
 | Circle a frame, write a note, send it, and the agent makes the next cut | https://trymontage.ai/guide/frame-by-frame-feedback-ai-video |
@@ -25,3 +25,5 @@ Each claim in the README, with where it comes from. Checked on December 1, 2026 
 
 - I didn't run these examples again for this repo. The prompts are the published ones. Where an example's notes are marked as illustration, I wrote them.
 - The skill and rules are my own writing about how to work. They aren't a claim about what any tool returns.
+
+- Cursor was renamed Grok Build on Nov 30, 2026. Grok's docs (https://docs.grok.com/build/agents-window/mcp, read Dec 2) say the same `.cursor/mcp.json` is still read. I haven't tested Montage on a current install.

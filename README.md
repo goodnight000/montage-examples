@@ -24,7 +24,8 @@ If you'd rather see what it does, the manual steps are:
 
 - Claude Code: `claude plugin install montage --marketplace https://studio.trymontage.ai/plugins/claude/marketplace.json`, or `claude mcp add --scope user --transport http montage https://studio.trymontage.ai/mcp`
 - Codex CLI: `codex mcp add montage --url https://studio.trymontage.ai/mcp`, then `codex mcp login montage`
-- Cursor: add `"montage": { "url": "https://studio.trymontage.ai/mcp" }` to `~/.cursor/mcp.json`, then `cursor-agent mcp login montage`
+- Cursor (now called Grok Build, which still reads the same file): add `"montage": { "url": "https://studio.trymontage.ai/mcp" }` under `mcpServers` in `~/.cursor/mcp.json`, then `cursor-agent mcp login montage`
+- claude.ai or Claude Desktop: Settings, Connectors, Add custom connector, name `montage`, URL `https://studio.trymontage.ai/mcp`
 - VS Code: `code --add-mcp '{"name":"montage","type":"http","url":"https://studio.trymontage.ai/mcp"}'`
 
 The server is `https://studio.trymontage.ai/mcp`, streamable HTTP, sign-in through your browser. More in the [MCP guide](https://trymontage.ai/guide/video-mcp-server).
