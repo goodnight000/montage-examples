@@ -86,8 +86,6 @@ Prompts you can copy, each with the notes that came after.
 
 Where an example's notes are my own illustration and not from a real project, the file says so.
 
-The images in `assets/coming-someday/` are from Coming Someday. They're published on trymontage.ai and included here only to show the examples. They aren't covered by the MIT license. See [assets/README.md](assets/README.md).
-
 ## Facts and sources
 
 [docs/facts-checked.md](docs/facts-checked.md) lists each claim above with its source and the date I checked it. If something is out of date, open an issue.
@@ -102,4 +100,4 @@ The images in `assets/coming-someday/` are from Coming Someday. They're publishe
 
 ## License
 
-MIT for the text files in this repo. See [LICENSE](LICENSE). Not the images, see above.
+MIT. See [LICENSE](LICENSE).

@@ -1,6 +1,6 @@
 # Facts checked
 
-Each claim in the README, with where it comes from. Checked on December 1, 2026 against the live site. If a page changes, this file can go stale. Open an issue and I'll fix it.
+Each claim in the README, with where it comes from. Checked on December 2, 2026 against the live site. If a page changes, this file can go stale. Open an issue and I'll fix it.
 
 | Claim | Source |
 |---|---|
@@ -18,7 +18,7 @@ Each claim in the README, with where it comes from. Checked on December 1, 2026 
 | Paid plans add commercial use, sharper exports and generated sound | https://trymontage.ai/pricing |
 | Generated music, sound effects and voice cost credits | https://trymontage.ai/pricing |
 | Coming Someday prompt, pitches, notes and timings | https://trymontage.ai/demo/coming-someday |
-| Montage is a different product from getmontage.ai and OpenMontage | https://trymontage.ai/guide/montage-vs-openmontage |
+| Montage is a different product from getmontage.ai and OpenMontage | https://trymontage.ai/guide/montage-vs-openmontage and https://getmontage.ai (a separate company's site) |
 | Support, community and contact addresses | https://trymontage.ai/contact |
 
 ## Not checked
