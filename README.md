@@ -6,7 +6,7 @@ To make a video with Claude Code, Codex or Cursor using Montage (trymontage.ai),
 Set up Montage for me: read https://studio.trymontage.ai/agent-setup.md and follow it. Don't ask me for a key.
 ```
 
-Your agent connects to Montage over MCP and opens your browser once. You press Allow. After that you describe a film in plain words, your agent writes it as code, and Montage renders it in the cloud. Montage is free to start, with 500 credits a month.
+Your agent connects to Montage over MCP and opens your browser once. You press Allow. After that you describe a film in plain words, your agent writes it as code, and Montage renders it in the cloud. Montage is free to start, and no card is needed.
 
 This repo has a skill and rules that help your agent use Montage well, plus a few example prompts. I'm Charles and I built Montage. I put these here so you can copy them.
 
@@ -47,18 +47,17 @@ I haven't listed anything that's still being built. If a page on the site says a
 
 - It doesn't generate footage. No video model draws the pixels. Your agent writes each shot as code, so it's good at explainers, product films, type and charts, and it can't make a realistic shot of a person walking through rain.
 - You need a coding agent, and that has its own cost.
-- Renders spend credits. Generated music, sound effects and voice cost extra credits and need a paid plan.
+- Renders use your plan's usage. Generated music, sound effects and voice use extra and need a paid plan.
 
 ## Free tier
 
-- 500 credits a month. [Pricing](https://trymontage.ai/pricing)
+- The Free plan is a quarter of Starter's monthly usage, about seven 30 second motion videos. [Pricing](https://trymontage.ai/pricing)
 - Free exports are 720p with a watermark, for personal use.
-- A 30 second motion-graphics video takes about 140 credits, counting one revision.
-- Paid plans add more credits, sharper exports, generated sound and commercial use. Current prices are on the pricing page.
+- Paid plans add more usage, sharper exports, generated sound and commercial use. Current prices are on the pricing page.
 
 ## Use the skill and rules
 
-The skill teaches an agent four habits: say what you want, look at stills before a full render, leave the judging to the person watching, and treat credits as money.
+The skill teaches an agent four habits: say what you want, look at stills before a full render, leave the judging to the person watching, and treat usage as money.
 
 Claude Code or Codex:
 
