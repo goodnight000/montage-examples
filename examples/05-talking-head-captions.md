@@ -21,4 +21,4 @@ My own illustration, not from a real project.
 
 ## Cost
 
-The guide estimates about 310 credits for a 60 second edit with captions, counting one revision. Details: https://trymontage.ai/pricing
+The pricing page puts a 60 second talking-head edit with captions at about 7.8% of Starter's monthly usage, counting one revision. Details: https://trymontage.ai/pricing

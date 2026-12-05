@@ -13,7 +13,7 @@ Use our brand palette and real UI text. Show me a first cut before adding music.
 ## Why it's written this way
 
 - It points the agent at real files, so the video uses your actual UI text and screens.
-- "A first cut before adding music" keeps generated sound, which costs extra credits, out of the first pass.
+- "A first cut before adding music" keeps generated sound, which counts extra against your usage, out of the first pass.
 - Three workflows in 30 seconds is about ten seconds each. If the first cut feels rushed, say so in a note and cut one.
 
 ## Notes you might send

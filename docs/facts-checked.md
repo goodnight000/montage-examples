@@ -1,6 +1,6 @@
 # Facts checked
 
-Each claim in the README, with where it comes from. Checked on December 2, 2026 against the live site. If a page changes, this file can go stale. Open an issue and I'll fix it.
+Each claim in the README, with where it comes from. The pricing rows were checked on December 5, 2026 against the live pricing page. The other rows were checked on December 2, 2026 against the live site. If a page changes, this file can go stale. Open an issue and I'll fix it.
 
 | Claim | Source |
 |---|---|
@@ -15,7 +15,7 @@ Each claim in the README, with where it comes from. Checked on December 2, 2026 
 | No video model draws the pixels | https://trymontage.ai/guide/code-video-vs-ai-video-generators |
 | Free: a quarter of Starter's monthly usage, about seven 30 second motion videos, 720p exports with a watermark, personal use, no card needed. Checked Dec 5, 2026 | https://trymontage.ai/pricing |
 | A 30 second motion-graphics video uses about 3.5% of Starter's monthly usage, counting one revision. Checked Dec 5, 2026 | https://trymontage.ai/pricing |
-| Paid plans add commercial use, sharper exports and generated sound | https://trymontage.ai/pricing |
+| Paid plans add commercial use, sharper exports and generated sound. Checked Dec 5, 2026 | https://trymontage.ai/pricing |
 | Generated music, sound effects and voice use extra usage and come with paid plans. Free gets 20 library sound effects a month. Checked Dec 5, 2026 | https://trymontage.ai/pricing |
 | Coming Someday prompt, pitches, notes and timings | https://trymontage.ai/demo/coming-someday |
 | Montage is a different product from getmontage.ai and OpenMontage | https://trymontage.ai/guide/montage-vs-openmontage and https://getmontage.ai (a separate company's site) |

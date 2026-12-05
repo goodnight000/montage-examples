@@ -21,4 +21,4 @@ These notes are my own illustration, not from a real project. They show the shap
 
 ## Cost
 
-The guide estimates about 140 credits for a 30 second motion-graphics video, counting a first version and one revision. The free plan has 500 credits a month. Details: https://trymontage.ai/pricing
+The pricing page puts a 30 second motion-graphics video at about 3.5% of Starter's monthly usage, counting a first version and one revision. The Free plan is a quarter of Starter's usage, about seven 30 second motion videos. Details: https://trymontage.ai/pricing
