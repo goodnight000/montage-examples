@@ -4,7 +4,7 @@ Each claim in the README, with where it comes from. The pricing rows were checke
 
 | Claim | Source |
 |---|---|
-| One pasted prompt sets Montage up in Claude Code, Codex or Cursor, and you press Allow in your browser | https://studio.trymontage.ai/agent-setup.md and https://trymontage.ai/guide/codex-cursor-video |
+| One pasted prompt sets Montage up in Claude Code, Codex or Cursor. The agent normally installs the client and skill, you press Allow in your browser, and MCP is the fallback. Checked Dec 7, 2026 | https://studio.trymontage.ai/agent-setup.md |
 | The server is https://studio.trymontage.ai/mcp, streamable HTTP, sign-in in the browser, no key | https://trymontage.ai/guide/video-mcp-server |
 | Manual setup commands for Claude Code, Codex, Cursor, claude.ai and VS Code | https://trymontage.ai/guide/video-mcp-server and https://studio.trymontage.ai/agent-setup-mcp.md |
 | Your agent writes the film as code and Montage renders it in the cloud | https://trymontage.ai/guide/cloud-video-rendering-for-coding-agents |

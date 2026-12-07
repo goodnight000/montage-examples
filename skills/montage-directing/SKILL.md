@@ -1,6 +1,6 @@
 ---
 name: montage-directing
-description: "Use when the person asks for a video, animation, explainer, launch film or captioned edit and Montage's tools (open, still, cut, here, status) are connected. Covers how to take a brief, check frames before rendering a full cut, handle the notes a person marks in the studio, and keep their usage in mind. Not for setting Montage up, and not for a still image or audio on its own."
+description: "Use when the person asks for a video, animation, explainer, launch film or captioned edit and Montage's tools (open, still, cut, here, status) are available through its client or MCP. Covers how to take a brief, check frames before rendering a full cut, handle the notes a person marks in the studio, and keep their usage in mind. Not for setting Montage up, and not for a still image or audio on its own."
 metadata:
   source: montage-examples
   version: 0.1.0
@@ -12,7 +12,7 @@ This skill covers how to work, not what the tools are. Montage's own skill lists
 
 Montage is a cloud video studio. You write the film as code, Montage renders it, and the person watches each cut in the browser studio. No video model draws the pixels, so the picture is only as good as the code and the looks you check.
 
-If Montage's tools aren't in your tool list, stop and tell the person: "Montage isn't connected. Paste this into me and I'll set it up: Set up Montage for me: read https://studio.trymontage.ai/agent-setup.md and follow it. Don't ask me for a key." Don't improvise setup steps from anywhere else.
+If neither the Montage client nor its MCP tools are connected, stop and tell the person: "Montage isn't connected. Paste this into me and I'll set it up: Set up Montage for me: read https://studio.trymontage.ai/agent-setup.md and follow it. Don't ask me for a key." Don't improvise setup steps from anywhere else.
 
 ## 1. Take the brief before you build
 
