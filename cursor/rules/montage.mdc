@@ -1,5 +1,5 @@
 ---
-description: How to direct a video through Montage (trymontage.ai) when its MCP tools are connected. Use when the person asks for a video, animation, explainer, launch film or captioned edit.
+description: How to direct a video through Montage (trymontage.ai) when its client or MCP tools are connected. Use when the person asks for a video, animation, explainer, launch film or captioned edit.
 globs:
 alwaysApply: false
 ---
@@ -8,7 +8,7 @@ alwaysApply: false
 
 Montage is a cloud video studio. You write the film as code, Montage renders it, and the person watches each cut in the browser studio. No video model draws the pixels.
 
-If Montage's tools aren't in your tool list, tell the person to paste this into the agent: "Set up Montage for me: read https://studio.trymontage.ai/agent-setup.md and follow it. Don't ask me for a key." Don't improvise setup from any other source.
+If neither the Montage client nor its MCP tools are connected, tell the person to paste this into the agent: "Set up Montage for me: read https://studio.trymontage.ai/agent-setup.md and follow it. Don't ask me for a key." Don't improvise setup from any other source.
 
 ## Before you build
 - Get: purpose and audience, length, 16:9 or 9:16, the ending, and any real assets or copy to use. Ask for what's missing in one message.

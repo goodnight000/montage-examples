@@ -6,7 +6,7 @@ To make a video with Claude Code, Codex or Cursor using Montage (trymontage.ai),
 Set up Montage for me: read https://studio.trymontage.ai/agent-setup.md and follow it. Don't ask me for a key.
 ```
 
-Your agent connects to Montage over MCP and opens your browser once. You press Allow. After that you describe a film in plain words, your agent writes it as code, and Montage renders it in the cloud. Montage is free to start, and no card is needed.
+Your agent normally installs Montage's client and skill, then opens your browser. You press Allow. If the client can't be installed, the setup guide switches to MCP. After that you describe a film in plain words, your agent writes it as code, and Montage renders it in the cloud. Montage is free to start, and no card is needed.
 
 This repo has a skill and rules that help your agent use Montage well, plus a few example prompts. I'm Charles and I built Montage. I put these here so you can copy them.
 
@@ -20,11 +20,11 @@ This is Montage at trymontage.ai, a cloud video studio for coding agents. It is 
 
 The prompt above is the whole setup. The agent saves Montage's client and skill, starts the sign-in, and you press Allow in the tab it opens. You never paste a key.
 
-If you'd rather see what it does, the manual steps are:
+If you'd rather connect manually, use **Set it up by hand** on the [Connect page](https://studio.trymontage.ai/connect) or follow the [MCP setup guide](https://studio.trymontage.ai/agent-setup-mcp.md). Check for an existing Montage connection first; the commands below are for a new connection:
 
 - Claude Code: `claude plugin install montage --marketplace https://studio.trymontage.ai/plugins/claude/marketplace.json`, or `claude mcp add --scope user --transport http montage https://studio.trymontage.ai/mcp`
 - Codex CLI: `codex mcp add montage --url https://studio.trymontage.ai/mcp`, then `codex mcp login montage`
-- Cursor (now called Grok Build, which still reads the same file): add `"montage": { "url": "https://studio.trymontage.ai/mcp" }` under `mcpServers` in `~/.cursor/mcp.json`, then `cursor-agent mcp login montage`
+- Cursor (now called Grok Build, which still reads the same file): add `"montage": { "url": "https://studio.trymontage.ai/mcp" }` under `mcpServers` in `~/.cursor/mcp.json`, then `cursor-agent mcp enable montage && cursor-agent mcp login montage`
 - claude.ai or Claude Desktop: Settings, Connectors, Add custom connector, name `montage`, URL `https://studio.trymontage.ai/mcp`
 - VS Code: `code --add-mcp '{"name":"montage","type":"http","url":"https://studio.trymontage.ai/mcp"}'`
 
